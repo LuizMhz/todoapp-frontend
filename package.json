@@ -1,5 +1,4 @@
 {
-<<<<<<< HEAD
   "name": "todoapp",
   "version": "0.0.0",
   "scripts": {
@@ -31,21 +30,3 @@
     "vitest": "^4.0.8"
   }
 }
-=======
-  "name": "api",
-  "version": "1.0.0",
-  "description": "",
-  "license": "ISC",
-  "author": "",
-  "type": "commonjs",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node index.js"
-  },
-  "dependencies": {
-    "express": "^5.2.1",
-    "mongoose": "^9.3.0"
-  }
-}
->>>>>>> b34a0be7a0b8c6662f6fbf405dbb424d3b71fdee
